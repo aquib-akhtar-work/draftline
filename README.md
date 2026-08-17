@@ -72,6 +72,8 @@ Run:
 
 Then open http://localhost:3000 on the same machine. On UmbrelOS, use the server's Tailscale address from your MacBook, for example http://100.x.y.z:3000. Keep port 3000 private to your Tailscale network; do not expose it directly to the public internet.
 
+If port 3000 is already used on the server, set a different host port before starting, for example DRAFTLINE_PORT=3001 docker compose up -d --build.
+
 To update after pulling new code:
 
     git pull
