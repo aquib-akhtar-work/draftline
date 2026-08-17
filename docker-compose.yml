@@ -1,0 +1,12 @@
+services:
+  draftline:
+    build: .
+    container_name: draftline
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - draftline_data:/app/data
+
+volumes:
+  draftline_data:

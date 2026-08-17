@@ -1,0 +1,11 @@
+node_modules
+.next
+coverage
+.env
+.env.local
+*.log
+data/*.db
+data/*.db-*
+data/.session-key
+*.tsbuildinfo
+.DS_Store
